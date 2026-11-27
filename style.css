@@ -1,0 +1,305 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #080808;
+    color: antiquewhite;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* MENU */
+
+header {
+    background-color: #151515;
+    padding: 15px;
+    border-bottom: 1px solid #333;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: antiquewhite;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #999;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 40px;
+    margin-top: 20px;
+    letter-spacing: 4px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #999;
+    margin-bottom: 30px;
+}
+
+/* IMAGENS */
+
+.container {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.container img {
+    width: 100%;
+    max-width: 700px;
+    border-radius: 10px;
+}
+
+.foto-container {
+    text-align: center;
+    margin: 35px 0;
+}
+
+.foto-container img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid antiquewhite;
+}
+
+/* SEÇÕES */
+
+section {
+    background-color: #151515;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 10px;
+    border: 1px solid #292929;
+}
+
+h2 {
+    color: antiquewhite;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #444;
+    padding-bottom: 10px;
+}
+
+section p {
+    color: #ccc;
+    text-align: justify;
+}
+
+/* HABILIDADES */
+
+.habilidades {
+    list-style: none;
+}
+
+.habilidades li {
+    background-color: #222;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    color: #ddd;
+    transition: 0.3s;
+}
+
+.habilidades li:hover {
+    background-color: #333;
+    transform: translateX(5px);
+}
+
+/* RODAPÉ */
+
+footer {
+    background-color: #151515;
+    text-align: center;
+    padding: 20px;
+    color: #888;
+    margin-top: 30px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    nav ul {
+        gap: 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    main {
+        padding: 20px 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+}
+
+/* RESPONSIVIDADE PARA TABLETS */
+
+@media (max-width: 900px) {
+
+    main {
+        max-width: 95%;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    .container img {
+        max-width: 100%;
+    }
+
+}
+
+/* RESPONSIVIDADE PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    /* MENU */
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    /* TÍTULOS */
+
+    h1 {
+        font-size: 28px;
+        letter-spacing: 2px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    /* CONTEÚDO */
+
+    main {
+        width: 100%;
+        padding: 15px;
+    }
+
+    section {
+        padding: 15px;
+        margin: 15px 0;
+    }
+
+    /* IMAGENS */
+
+    .container img {
+        width: 100%;
+    }
+
+    .foto-container img {
+        width: 150px;
+        height: 150px;
+    }
+
+    /* TEXTOS */
+
+    p {
+        font-size: 14px;
+    }
+
+    .subtitulo {
+        font-size: 14px;
+    }
+
+}
+
+/* CELULARES MUITO PEQUENOS */
+
+@media (max-width: 400px) {
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .foto-container img {
+        width: 120px;
+        height: 120px;
+    }
+
+    section {
+        padding: 12px;
+    }
+
+}
+
+/* ÁREA DE CONTATO */
+
+#formContato {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#formContato label {
+    color: antiquewhite;
+}
+
+#formContato input,
+#formContato textarea {
+    padding: 12px;
+    border: 1px solid #444;
+    border-radius: 5px;
+    background-color: #222;
+    color: antiquewhite;
+    font-family: Arial, sans-serif;
+    width: 100%;
+}
+
+#formContato button {
+    padding: 12px;
+    background-color: antiquewhite;
+    color: #080808;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#formContato button:hover {
+    background-color: #ccc;
+}
+
+#retorno {
+    margin-top: 10px;
+    color: antiquewhite;
+}
+

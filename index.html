@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfólio - Gregory</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="MeuPerfil.html">Meu Perfil</a></li>
+                <li><a href="CH.html">Ciências Humanas</a></li>
+                <li><a href="CN.html">Ciências da Natureza</a></li>
+                <li><a href="LGG.html">Linguagens</a></li>
+                <li><a href="MAT.html">Matemática</a></li>
+                <li><a href="TI.html">Tecnico em informatica</a></li>
+                <li><a href="Repositorio.html">meu repositório</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <h1>PORTIFÓLIO</h1>
+
+        <div class="container">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvZdoTN-UQNr7xYXYgu6Egw3ua95J2yytukZTwyxhNdq66Fwa7JSefJZs&s=10"
+                alt="Imagem de referência do portfólio">
+        </div>
+
+        <div class="foto-container">
+            <img src="greg_de_social.jpg" alt="Minha foto">
+        </div>
+
+ <p class="subtitulo">
+  Gregory Santos de Oliveira
+  <br>
+            Meu desenvolvimento durante o ensino médio
+        </p>
+        <section>
+            <h2>Uma breve apresentação</h2>
+
+            <p>
+                Meu nome é Gregory Santos de Oliveira, tenho 18 anos e atualmente curso o terceiro ano do Ensino Médio
+                 Técnico no Senac Nações Unidas. Ao longo da minha trajetória acadêmica, desenvolvi interesses em 
+                 diferentes áreas, especialmente política, relações internacionais e tecnologia. Entre minhas 
+                 atividades de interesse, destaco a participação em simulações da Organização das Nações Unidas (ONU),
+                  além do hábito de ouvir música e buscar conhecimentos sobre assuntos políticos e sociais.
+            </p>
+        </section>
+
+        <section>
+            <h2>Hard Skills</h2>
+
+            <ul class="habilidades">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Java (fundamentos básicos)</li>
+                <li>Pacote Office</li>
+                <li>Desenvolvimento básico de jogos</li>
+                <li>Ensino Médio Técnico no Senac</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Soft Skills</h2>
+
+            <ul class="habilidades">
+                <li>Responsabilidade</li>
+                <li>Resolução de problemas</li>
+                <li>Facilidade no diálogo</li>
+                <li>Adaptabilidade</li>
+                <li>Eficiência em negociação</li>
+                <li>Pontualidade</li>
+                <li>Comunicação objetiva</li>
+                <li>Facilidade no aprendizado</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Perfil Profissional</h2>
+
+            <p>
+                A tempos eu possuo grande interesse em areas 
+                voltadas as ciencias huamanas, como filosofia, sociologia e politica.
+                hoje, com interesses voltados biologia, busco minha especialização na area de 
+                odontologia, buscando me aprimorar na area da saude com cursos como ASB(Auxiliar em Saúde Bucal),
+                odontologia, entre outros. <br>
+                meu objetivo com este portifolio é demonstrar as habilidades desenvolvidas durante o terceiro ano,
+                 não apenas na area de TI, mas integrando as areas e seus respectivos modos de contribuição para a area.
+
+            </p>
+        </section>
+<section id="contato">
+    <h2>Entre em contato</h2>
+
+    <p>Preencha os campos abaixo para enviar uma mensagem.</p>
+
+    <form id="formContato">
+
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" required>
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" rows="5" required></textarea>
+
+        <button type="submit">Enviar mensagem</button>
+
+    </form>
+
+    <p id="retorno"></p>
+</section>
+<section id="painelAdmin" hidden>
+    <h2>Painel administrativo</h2>
+    <p>Mensagens recebidas pelo formulário:</p>
+
+    <div id="listaContatos"></div>
+</section>
+
+    </main>
+
+   <footer>
+    <p>Gregory Santos de Oliveira - Portfólio 2026</p>
+    <br>
+    <a href="index.html">Voltar ao início</a>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+
+<script>
+    console.log("TESTE EMAILJS:", typeof emailjs);
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="contato.js"></script>
+
+</body>
+</html>
